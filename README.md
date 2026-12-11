@@ -14,7 +14,7 @@ progress, students can eliminate last-minute cramming, reduce academic stress, a
 stay on top of their semester goals. 
 
 ## How to run
-Requires Node.js installed to run. Run the command 'node server.js' in project root in
+Requires Node.js installed to run. Run the command `node server.js` in project root in
 order to run the webpage on localhost. Once server is running, go to http://localhost:3000
 to access the webpage.
 
